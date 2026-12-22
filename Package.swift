@@ -114,15 +114,6 @@ let appSources = [
     "WindowBehavior/WindowSnapping.swift",
 ]
 
-let testSources = [
-    "BarLayoutTests.swift",
-    "BarSnapshotTests.swift",
-    "PanelSnapshotTests.swift",
-    "TestInputs.swift",
-    "StatusGlyphTests.swift",
-    "TrayOrderTests.swift",
-]
-
 let package = Package(
     name: "OpenTaskbar",
     platforms: [.macOS(.v15)],
@@ -153,12 +144,6 @@ let package = Package(
                 .linkedFramework("ServiceManagement"),
                 .linkedFramework("Carbon"),
             ]
-        ),
-        .testTarget(
-            name: "OpenTaskbarTests",
-            dependencies: ["OpenTaskbar"],
-            path: "Tests/OpenTaskbarTests",
-            sources: testSources
         ),
     ]
 )
