@@ -100,7 +100,7 @@ Grab the latest release from the [Releases](https://github.com/lso2/OpenTaskbar/
 
 ## Requirements
 
-- **macOS 13+** (Ventura or later)
+- **macOS 15+** (Sequoia or later)
 
 ## Settings and data
 
@@ -170,7 +170,7 @@ Pull requests are welcome. See [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Make your changes (keep to the existing Swift 5.9 target)
-4. Build and test on macOS 13+
+4. Build and test on macOS 15+
 5. Commit your changes (`git commit -m 'Add amazing feature'`)
 6. Push to the branch (`git push origin feature/amazing-feature`)
 7. Open a Pull Request
