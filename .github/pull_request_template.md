@@ -12,7 +12,7 @@ None
 
 ## Signature
 
-I have read [CONTRIBUTING.md](https://github.com/lso2/OpenTaskbar/blob/main/CONTRIBUTING.md) and agree to its terms. I assign the copyright in this contribution to PlexPixel.
+I have read [CONTRIBUTING.md](https://github.com/lso2/OpenTaskbar/blob/main/.github/CONTRIBUTING.md) and agree to its terms. I assign the copyright in this contribution to PlexPixel.
 
 Signed:
 Date:

@@ -165,7 +165,7 @@ OPENTASKBAR_SNAPSHOTS=$PWD/.build/snapshots swift test
 
 ## Contributing
 
-Pull requests are welcome. Contributed code becomes part of OpenTaskbar and belongs to PlexPixel. [CONTRIBUTING.md](CONTRIBUTING.md) has the terms.
+Pull requests are welcome. Contributed code becomes part of OpenTaskbar and belongs to PlexPixel. [CONTRIBUTING.md](.github/CONTRIBUTING.md) has the terms.
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -188,7 +188,7 @@ OpenTaskbar is source-available under the PlexPixel Community License 1.0. The f
 - **Allowed:** using OpenTaskbar for free at home and at work, reading the code, building it unmodified, changing a copy for your own personal, non-work use as one person, and forking it to send a pull request.
 - **Not allowed:** using a changed copy for work, publishing, sharing, renaming or selling a copy or a modified version, publishing patches or prompts that make one, using the code in another product, and using AI to turn the code into another product.
 
-The OpenTaskbar and PlexPixel names and logos are not licensed. Sparkle, the updater in the app, is under its own license in [THIRD-PARTY.txt](THIRD-PARTY.txt).
+The OpenTaskbar and PlexPixel names and logos are not licensed. Sparkle, the updater in the app, is under its own license in [THIRD-PARTY.txt](Resources/THIRD-PARTY.txt).
 
 ---
 

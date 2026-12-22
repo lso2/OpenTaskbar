@@ -1,8 +1,8 @@
 # Contributing to OpenTaskbar
 
-Bug reports, ideas and pull requests are welcome. The steps are in the [README](README.md#contributing).
+Bug reports, ideas and pull requests are welcome. The steps are in the [README](../README.md#contributing).
 
-OpenTaskbar belongs to PlexPixel, and contributed code becomes part of it. A fork is for preparing a pull request. The [license](LICENSE) does not allow releasing a separate version.
+OpenTaskbar belongs to PlexPixel, and contributed code becomes part of it. A fork is for preparing a pull request. The [license](../LICENSE) does not allow releasing a separate version.
 
 ## Terms for contributed code
 
