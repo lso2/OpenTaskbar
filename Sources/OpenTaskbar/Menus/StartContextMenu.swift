@@ -31,10 +31,11 @@ enum StartContextMenu {
     }
 
     // A detached shell waits for this process to exit, then opens the bundle again.
+    // Launch Services can still list the exited process, and -n starts a new one regardless.
     static func relaunch() {
         let path = Bundle.main.bundlePath
         let pid = ProcessInfo.processInfo.processIdentifier
-        PowerActions.run("/bin/sh", ["-c", "while kill -0 \(pid) 2>/dev/null; do sleep 0.1; done; /usr/bin/open \"\(path)\""])
+        PowerActions.run("/bin/sh", ["-c", "while kill -0 \(pid) 2>/dev/null; do sleep 0.1; done; /usr/bin/open -n \"\(path)\""])
         NSApp.terminate(nil)
     }
 }

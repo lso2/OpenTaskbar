@@ -28,7 +28,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         ModuleHost.apply()
         SettingsStore.shared.observe { ModuleHost.apply() }
         Updater.shared.start()
-        PermissionsSetup.shared.showIfNeeded()
+        WiFi.shared.whenLocationReported { PermissionsSetup.shared.showIfNeeded() }
 
         Log.app.info("OpenTaskbar started from \(Bundle.main.bundlePath, privacy: .public)")
         for grant in Permissions.Grant.allCases {

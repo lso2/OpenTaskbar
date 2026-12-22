@@ -1,0 +1,98 @@
+OpenTaskbar
+Copyright (c) 2026 PlexPixel (https://plexpixel.com). All rights reserved.
+
+PLEXPIXEL COMMUNITY LICENSE 1.0
+
+The source code is public so that anyone can read it, check it and help improve it. The software stays the
+property of PlexPixel. This is not an open source license.
+
+By installing, using, building or changing the software, you accept this license as a contract with PlexPixel. If
+you do not accept it, you may not do any of these.
+
+1. What you may do
+PlexPixel grants you a non-exclusive, non-transferable, revocable license, free of charge, to:
+  a. install and use the software, for personal or business purposes, on computers you own or control, in the
+     unmodified form distributed by PlexPixel or built by you from the unmodified source code;
+  b. read the source code, to learn how the software works and to check its security;
+  c. if you are an individual, change the source code and use the changed copy yourself, on computers you own, for
+     personal, non-work use only. A changed copy is for that one person. It may not be used by or for a company or
+     any other organization. You may not publish it, share it or give it to anyone else, including coworkers, and
+     putting it in a public repository or fork counts as publishing;
+  d. change and build a copy of the source code only to prepare, test and submit a contribution to PlexPixel under
+     section 3. That copy may not be used for anything except testing. A public fork may hold the changes while
+     the contribution is prepared and reviewed;
+  e. keep a fork of the repository on GitHub, only to view it there or to submit a contribution. Rights that the
+     GitHub Terms of Service give to GitHub users for public repositories are not limited by this license.
+
+2. What you may not do
+Except as section 1 allows, you may not, and may not allow or help anyone else to:
+  a. copy, publish, redistribute, sell, rent, lease or sublicense the software or any part of it, including its
+     source code, design, icons, images, text and documentation;
+  b. release or distribute a modified version of the software, or any work derived from it, free or paid. This
+     includes patches, scripts, prompts or instructions made to turn the software into a modified or renamed
+     version;
+  c. rename or rebrand the software, or present the software or any part of it as your own work;
+  d. use any part of the software in another product;
+  e. use artificial intelligence or any other automated tool to copy, rewrite, translate or imitate the software's
+     code or design for another product. Using such tools on a contribution or on your own private copy is
+     allowed;
+  f. use the software or any part of it as training, fine-tuning, evaluation or retrieval data for an artificial
+     intelligence or machine learning system;
+  g. remove or change any copyright notice, this license or any attribution in the software.
+
+3. Contributions
+Contributions are welcome and are accepted under the terms in CONTRIBUTING.md. Accepted contributions become part
+of the software and the property of PlexPixel. Contributors are credited.
+
+4. Names and logos
+This license grants no right to the PlexPixel and OpenTaskbar names or logos.
+
+Third-party software in OpenTaskbar is under its own licenses, listed in THIRD-PARTY.txt.
+
+5. Ownership
+The software is licensed, not sold. PlexPixel keeps all rights, title and interest in it, including all
+intellectual property rights. Any right not expressly granted in this license is reserved. Nothing in this license
+limits rights that applicable law gives you and does not allow a license to limit, including fair use.
+
+6. Versions
+This license applies to the version of the software it is included with.
+
+7. Termination
+This license ends automatically if you break any of its terms. When it ends, you must stop using the software and
+delete every copy of it you have.
+
+Breaking section 2 causes harm that money alone cannot repair. PlexPixel may ask a court to order it stopped, in
+addition to any other remedy.
+
+8. No warranty
+The software is provided "as is", without warranty of any kind, express or implied, including warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+
+9. Limitation of liability
+To the fullest extent permitted by law, PlexPixel is not liable for any damages arising from the use of, or the
+inability to use, the software.
+
+10. Continued versions
+PlexPixel owns the software even while it is not being developed. If PlexPixel publishes no commit, release or
+reply in the software's repository for 5 years in a row, or if the owner of PlexPixel dies and no successor takes
+over within 1 year, then despite sections 2 and 4 you may publish a continued version of the last published
+version, as long as it:
+  a. keeps the software's name and logo and the PlexPixel name and logo, unchanged. It may not be renamed or
+     rebranded;
+  b. shows "Created by PlexPixel" as the first credit in the app and at the top of its README, with a link to the
+     original repository;
+  c. says who maintains the continued version, below the PlexPixel credit;
+  d. shows PlexPixel's donate link, https://plexpixel.com/donate, first and at least as visibly as any other donate
+     link;
+  e. is free, has public source code and stays under this license.
+
+A successor is a person or company that receives the rights to the software and says so in its repository. A
+successor has all the rights of PlexPixel under this license.
+
+This does not transfer ownership or any rights to the names and logos. If PlexPixel or a successor becomes active
+again, continued versions already published may go on under these terms, but no new ones may start.
+
+11. General
+If a court finds part of this license unenforceable, the rest stays in effect.
+
+Permission requests: https://github.com/lso2/OpenTaskbar/issues

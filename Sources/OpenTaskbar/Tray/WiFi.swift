@@ -24,6 +24,8 @@ final class WiFi: NSObject {
     private var observers: [@MainActor () -> Void] = []
     private var location: CLLocationManager?
     private var started = false
+    private var locationReported = false
+    private var locationWaiters: [@MainActor () -> Void] = []
 
     func observe(_ observer: @escaping @MainActor () -> Void) {
         observers.append(observer)
@@ -37,11 +39,32 @@ final class WiFi: NSObject {
         for event in [CWEventType.powerDidChange, .ssidDidChange, .linkDidChange, .linkQualityDidChange] {
             try? client.startMonitoringEvent(with: event)
         }
+        makeLocationManager()
         refresh()
     }
 
+    // A new manager reads notDetermined until its first delegate call, so one manager is kept for the whole run.
+    private func makeLocationManager() {
+        guard location == nil else { return }
+        let manager = CLLocationManager()
+        location = manager
+        manager.delegate = self
+    }
+
+    // Runs the action once macOS has reported the Location authorization for this process.
+    func whenLocationReported(_ action: @escaping @MainActor () -> Void) {
+        if locationReported { action() } else { locationWaiters.append(action) }
+    }
+
+    private func reportLocation() {
+        locationReported = true
+        let waiting = locationWaiters
+        locationWaiters = []
+        for action in waiting { action() }
+    }
+
     var locationStatus: CLAuthorizationStatus {
-        location?.authorizationStatus ?? CLLocationManager().authorizationStatus
+        location?.authorizationStatus ?? .notDetermined
     }
 
     // Raw values 3 and 4 are "always" and "when in use"; macOS reports either for a granted app.
@@ -51,11 +74,7 @@ final class WiFi: NSObject {
 
     // Asked at first use, from the Wi-Fi menu or tooltip, so the prompt appears next to the thing needing it.
     func requestLocationIfNeeded() {
-        if location == nil {
-            let manager = CLLocationManager()
-            manager.delegate = self
-            location = manager
-        }
+        makeLocationManager()
         if location?.authorizationStatus == .notDetermined {
             location?.requestWhenInUseAuthorization()
         }
@@ -151,6 +170,9 @@ extension WiFi: CWEventDelegate {
 
 extension WiFi: CLLocationManagerDelegate {
     nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
-        Task { @MainActor in WiFi.shared.locationChanged() }
+        Task { @MainActor in
+            WiFi.shared.locationChanged()
+            WiFi.shared.reportLocation()
+        }
     }
 }

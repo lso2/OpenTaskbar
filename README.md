@@ -4,7 +4,7 @@
 ![Swift](https://img.shields.io/badge/Swift-6.3.3-FA7343.svg?logo=swift&logoColor=white)
 ![AppKit](https://img.shields.io/badge/UI-AppKit-1f6feb.svg)
 ![Version](https://img.shields.io/badge/Version-1.0.0-success.svg)
-![License](https://img.shields.io/badge/License-MIT-orange.svg)
+![License](https://img.shields.io/badge/License-Source--available-blue.svg)
 
 A native Windows 10-style taskbar for macOS. OpenTaskbar is a fully customizable bottom-docked taskbar with a Start button and full OpenShell style start menu, running-app buttons with adjustable hover peek, a system tray, screen off, calculator, clock, and more. Every size, spacing, and animation timing is pulled from the actual Windows 10 shell. Everything runs locally. It's smooth and fast and works just like Windows, but adapted to Mac functions (such as Finder instead of Windows Explorer). It feels completely seamless from Windows, so your muscle memory works. It's not a port; it was been built from scratch native to MacOS in Swift. I'm planning on making a Windows Explorer replacement as well in the near future, so star this project if you like it! 100% free, no ads, no premium, just free.
 
@@ -165,6 +165,8 @@ OPENTASKBAR_SNAPSHOTS=$PWD/.build/snapshots swift test
 
 ## Contributing
 
+Pull requests are welcome. Contributed code becomes part of OpenTaskbar and belongs to PlexPixel. [CONTRIBUTING.md](CONTRIBUTING.md) has the terms.
+
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Make your changes (keep to the existing Swift 5.9 target)
@@ -179,7 +181,14 @@ PlexPixel ([plexpixel.com](https://plexpixel.com))
 
 ## License
 
-MIT, see the [LICENSE](LICENSE) file for details.
+Copyright (C) 2026 PlexPixel
+
+OpenTaskbar is source-available under the PlexPixel Community License 1.0. The full text is in [LICENSE](LICENSE), and it is the text that applies.
+
+- **Allowed:** using OpenTaskbar for free at home and at work, reading the code, building it unmodified, changing a copy for your own personal, non-work use as one person, and forking it to send a pull request.
+- **Not allowed:** using a changed copy for work, publishing, sharing, renaming or selling a copy or a modified version, publishing patches or prompts that make one, using the code in another product, and using AI to turn the code into another product.
+
+The OpenTaskbar and PlexPixel names and logos are not licensed. Sparkle, the updater in the app, is under its own license in [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
 ---
 

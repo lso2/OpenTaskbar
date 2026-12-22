@@ -23,7 +23,7 @@
     <key>NSHighResolutionCapable</key>
     <true/>
     <key>NSHumanReadableCopyright</key>
-    <string>MIT License. Built by PlexPixel.</string>
+    <string>Copyright © 2026 PlexPixel. All rights reserved.</string>
     <key>SUFeedURL</key>
     <string>https://github.com/lso2/OpenTaskbar/releases/latest/download/appcast.xml</string>
     <key>SUPublicEDKey</key>
