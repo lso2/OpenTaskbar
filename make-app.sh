@@ -16,6 +16,8 @@ rm -rf "$here/build"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources/icons"
 
 cp "$here/.build/release/OpenTaskbar" "$app/Contents/MacOS/OpenTaskbar"
+# Debug map entries in the symbol table have the build folder's absolute paths. They are stripped from the bundle's copy.
+strip -S "$app/Contents/MacOS/OpenTaskbar"
 cp "$here/Resources/Info.plist" "$app/Contents/Info.plist"
 cp "$here/LICENSE" "$app/Contents/Resources/LICENSE.txt"
 cp "$here/Resources/THIRD-PARTY.txt" "$app/Contents/Resources/THIRD-PARTY.txt"
@@ -23,15 +25,16 @@ cp "$here/../hammerspoon/icons/"*.png "$app/Contents/Resources/icons/"
 mkdir -p "$app/Contents/Frameworks"
 ditto "$here/.build/release/Sparkle.framework" "$app/Contents/Frameworks/Sparkle.framework"
 
-# A Developer ID identity when one exists, then the local development identity, then ad hoc.
+# Order: OPENTASKBAR_IDENTITY, the development identity 1.0.0 was signed with when its keychain exists, Developer ID, ad hoc.
+# Accessibility and Screen Recording grants are tied to the signing identity. Users grant them again after an identity change.
 identity="${OPENTASKBAR_IDENTITY:-}"
-if [ -z "$identity" ]; then
-    identity="$(security find-identity -v -p codesigning | awk -F'"' '/Developer ID Application/ {print $2; exit}')"
-fi
 dev_keychain="$HOME/Library/Keychains/opentaskbar-dev.keychain-db"
-if [ -z "$identity" ] && [ -f "$dev_keychain" ]; then
+if { [ -z "$identity" ] || [ "$identity" = "OpenTaskbar Development" ]; } && [ -f "$dev_keychain" ]; then
     security unlock-keychain -p "$(cat "$HOME/.config/opentaskbar-dev/keychain-pass")" "$dev_keychain"
     identity="OpenTaskbar Development"
+fi
+if [ -z "$identity" ]; then
+    identity="$(security find-identity -v -p codesigning | awk -F'"' '/Developer ID Application/ {print $2; exit}')"
 fi
 identity="${identity:--}"
 
